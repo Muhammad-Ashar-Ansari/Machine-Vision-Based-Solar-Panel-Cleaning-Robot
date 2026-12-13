@@ -3,6 +3,12 @@
 
 **Final Year Project 2026 | Department of Mechatronic Engineering | MUET, Jamshoro**
 
+![Status](https://img.shields.io/badge/Project-Completed-brightgreen)
+![ESP32](https://img.shields.io/badge/Hardware-ESP32-blue)
+![Python](https://img.shields.io/badge/Python-OpenCV-yellow)
+![MQTT](https://img.shields.io/badge/Communication-MQTT-purple)
+![Thesis](https://img.shields.io/badge/Thesis-Submitted-success)
+
 ## 📌 Project Overview
 
 SolarBot PK is a machine vision-based solar panel cleaning robot developed as a Final Year Project at Mehran University of Engineering and Technology (MUET), Jamshoro.
